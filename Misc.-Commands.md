@@ -1,4 +1,3 @@
-# Misc. Commands
 ## 1 click
 drone meows
 ## 2 clicks
